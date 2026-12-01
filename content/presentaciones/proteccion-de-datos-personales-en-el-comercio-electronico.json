@@ -1,0 +1,25 @@
+{
+  "draft": false,
+  "meta_description": "Conoce qué revisa la autoridad peruana en una tienda en línea y qué comprobar sobre cookies, promociones, formularios, datos de reparto y reclamos.",
+  "slides": [
+    "/assets/uploads/presentaciones/1-ecommerce.jpg",
+    "/assets/uploads/presentaciones/2-ecommerce.jpg",
+    "/assets/uploads/presentaciones/3-ecommerce.jpg",
+    "/assets/uploads/presentaciones/4-ecommerce.jpg",
+    "/assets/uploads/presentaciones/5-ecommerce.jpg",
+    "/assets/uploads/presentaciones/6-ecommerce.jpg",
+    "/assets/uploads/presentaciones/7-ecommerce.jpg",
+    "/assets/uploads/presentaciones/8-ecommerce.jpg",
+    "/assets/uploads/presentaciones/9-ecommerce.jpg",
+    "/assets/uploads/presentaciones/10-ecommerce.jpg",
+    "/assets/uploads/presentaciones/11-ecommerce.jpg"
+  ],
+  "body": "Los datos personales entran en una tienda en línea incluso antes de que alguien haga un pedido. Una cookie puede activarse en la primera visita. Después, el comprador puede crear una cuenta, dejar su teléfono para coordinar la entrega o enviar una boleta para sustentar un reclamo. En cada paso conviene saber quién recibe esos datos y para qué los usa.\n\nLa presentación recoge seis casos revisados por la Autoridad Nacional de Protección de Datos Personales (ANPD) en el Perú. Entre las prácticas observadas figuran la instalación de cookies de marketing antes de que el visitante pudiera elegir, el registro condicionado a aceptar usos adicionales de los datos y la publicación de fotografías sin autorización válida.\n\nPara revisar tu tienda, puedes recorrerla como lo haría un cliente. Rechaza las cookies y comprueba cuáles siguen activas. Intenta comprar sin suscribirte a promociones. Lee el aviso que aparece antes de enviar un formulario. Luego, con tu equipo, verifica qué información recibe el operador de reparto, quién puede consultar los adjuntos de un reclamo y cómo atenderían a una persona que pide eliminar su cuenta.",
+  "sector": "retail",
+  "summary": "¿Tu cliente puede comprar sin aceptar promociones? ¿Qué datos recibe la empresa de reparto? Seis casos revisados por la autoridad peruana ayudan a identificar qué conviene revisar en tu tienda en línea, desde la primera visita hasta la posventa.",
+  "slug": "proteccion-de-datos-personales-en-el-comercio-electronico",
+  "date": "2026-12-01",
+  "categoria": "proteccion-de-datos",
+  "title_seo": "Protección de datos personales en el comercio electrónico",
+  "title": "Protección de datos personales en el comercio electrónico"
+}
