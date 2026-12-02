@@ -1,0 +1,46 @@
+{
+  "draft": false,
+  "meta_description": "La ANPD examinó el registro de clientes en una tienda virtual, la casilla obligatoria para recibir publicidad y el uso de cookies publicitarias.",
+  "slides": [
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/1-sem-2.jpg",
+      "alt": "La ANPD revisó cómo una tienda virtual pedía autorización para enviar publicidad, qué información ofrecía al registrar a sus clientes y cómo utilizaba las cookies."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/2-sem-2.jpg",
+      "alt": "La fiscalización abarcó el registro de usuarios, los formularios web, las cookies, el uso de imágenes y los envíos de datos al extranjero. Las multas de primera instancia sumaron 14,25 UIT."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/3-sem-2.jpg",
+      "alt": "\tEl cliente tenía que aceptar el uso de sus datos para promociones si quería crear una cuenta. Los formularios tampoco explicaban con suficiente precisión quién recibiría los datos ni cuánto tiempo se conservarían."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/4-sem-2.jpg",
+      "alt": "La ANPD concluyó que marcar una casilla obligatoria no expresaba una decisión libre sobre el envío de publicidad. Ordenó precisar el plazo de conservación e identificar a los destinatarios de los datos."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/5-sem-2.jpg",
+      "alt": "El visitante no podía rechazar la instalación de cookies publicitarias. La autoridad distinguió la falta de consentimiento para fines adicionales de la información incompleta en los formularios."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/6-sem-2.jpg",
+      "alt": "En una tienda virtual, los datos que el cliente entrega al registrarse o comprar también pueden utilizarse para analizar sus preferencias y dirigirle publicidad. El riesgo aparece cuando el cliente no puede decidir sobre esos usos adicionales."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/7-sem-2.jpg",
+      "alt": "Conviene revisar el recorrido completo del cliente. Debería poder abrir una cuenta, comprar y coordinar la entrega aunque decida que no quiere recibir promociones."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/8-sem-2.jpg",
+      "alt": "La política de privacidad debe reflejar qué datos recoge la tienda, para qué los usa, con quién los comparte y durante cuánto tiempo los conserva. La revisión incluye probar qué ocurre al dejar una casilla en blanco o intentar rechazar las cookies."
+    }
+  ],
+  "body": "**¿Qué pasaba al crear una cuenta?** El formulario de registro de una tienda virtual exigía marcar una casilla que autorizaba el uso de los datos personales para publicidad, promociones y otros fines adicionales. Quien dejaba la casilla en blanco no podía completar el registro. La Autoridad Nacional de Protección de Datos Personales (ANPD) concluyó que el cliente carecía de libertad para decidir si aceptaba esos usos. También observó que el sitio web no ofrecía una opción para rechazar la instalación de cookies publicitarias.\n\n**¿Qué información faltaba?** La tienda recogía datos mediante varios formularios web. Su política de privacidad no precisaba por cuánto tiempo conservaría los datos ni identificaba a quiénes se los transfería para analizar el comportamiento de los consumidores y gestionar sus redes sociales y su sitio web. La autoridad ordenó incorporar esa información.\n\n**¿Qué decidió la autoridad?** La ANPD distinguió dos infracciones. Una consistió en usar datos para fines adicionales sin consentimiento válido. La otra, en recoger datos mediante formularios sin brindar toda la información exigida. En primera instancia impuso multas de 6 UIT y 8,25 UIT, que sumaron **14,25 UIT**.\n\n*Resolución Directoral N.º 656-2022-JUS/DGTAIPD-DPDP.*",
+  "summary": "Para crear una cuenta en una tienda virtual, el cliente tenía que aceptar que usaran sus datos para enviarle publicidad. La ANPD revisó esa exigencia y si el visitante podía rechazar las cookies publicitarias.",
+  "slug": "proteccion-de-datos-en-el-comercio-electronico-registro-de-usuarios-publicidad-y-cookies",
+  "date": "2026-12-02",
+  "categoria": "proteccion-de-datos-personales",
+  "servicio": "proteccion-de-datos",
+  "title_seo": "Protección de datos en el comercio electrónico: registro de usuarios, publicidad y cookies",
+  "title": "Protección de datos en el comercio electrónico: registro de usuarios, publicidad y cookies"
+}
