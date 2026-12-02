@@ -1,0 +1,50 @@
+{
+  "draft": false,
+  "meta_description": "La ANPD revisó el uso de fotografías con fines promocionales y la información sobre datos personales en formularios de citas y cámaras de un centro de salud.",
+  "slides": [
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/1-sem-3.jpg",
+      "alt": "La ANPD examinó cómo un establecimiento de salud utilizaba imágenes con fines promocionales y recogía datos mediante su web, sus cámaras y sus documentos físicos."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/2-sem-3.jpg",
+      "alt": "La fiscalización comprendió el consentimiento para publicar imágenes, la información brindada a las personas y las medidas de seguridad. También se revisaron el flujo transfronterizo y el registro de bancos de datos. Las multas de primera instancia sumaron 28,5 UIT."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/3-sem-3.jpg",
+      "alt": "El establecimiento publicó fotografías de clientes para promocionar sus servicios y no pudo acreditar una autorización específica para ese uso. Además, la información que ofrecía en formularios, cámaras y documentos físicos era incompleta."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/4-sem-3.jpg",
+      "alt": "La autoridad exigió acreditar que las personas habían autorizado previamente la difusión de sus imágenes. También examinó qué información recibía una persona en el momento de pedir una cita, enviar una consulta o ser captada por las cámaras."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/5-sem-3.jpg",
+      "alt": "Aunque la fiscalización observó deficiencias en accesos, registros y custodia de documentos, la autoridad declaró infundada la imputación sobre medidas de seguridad."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/6-sem-3.jpg",
+      "alt": "Una persona puede entregar datos antes de acudir al establecimiento, por ejemplo, al pedir una cita por internet. Durante la visita también pueden recogerse datos en cámaras y archivos físicos. Publicar después una fotografía en la web introduce una finalidad promocional distinta de la atención."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/7-sem-3.jpg",
+      "alt": "El establecimiento puede identificar qué datos utiliza para gestionar consultas y citas, y en qué situaciones solicita autorización para difundir fotografías o información con fines promocionales."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/8-sem-3.jpg",
+      "alt": "Antes de publicar una imagen, conviene identificar quién verificará la autorización, qué uso cubre y dónde se conserva la evidencia. Esa revisión debe coincidir con lo que efectivamente se publica en la web."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/9-sem-3.jpg",
+      "alt": "¿La política de privacidad del establecimiento describe lo que ocurre cuando una persona solicita una cita, ingresa a un área con cámaras o autoriza la publicación de su fotografía?"
+    }
+  ],
+  "body": "**¿Qué ocurrió con las fotografías?** Un establecimiento de salud utilizó imágenes de clientes para promocionar sus servicios en su página web. Durante el procedimiento, no pudo acreditar que las personas fotografiadas hubieran autorizado previamente la publicación de sus imágenes con esa finalidad.\n\n**¿Qué otros canales revisó la autoridad?** La Autoridad Nacional de Protección de Datos Personales (ANPD) examinó los formularios web «Contáctanos» y «Citas», las cámaras de videovigilancia y los documentos físicos. Encontró que el establecimiento recogía datos por esos medios sin brindar a las personas toda la información exigida sobre su uso. La fiscalización también abarcó el envío de datos al extranjero y la inscripción de bancos de datos personales.\n\n**¿Qué ocurrió con las observaciones de seguridad?** Los fiscalizadores cuestionaron los permisos de acceso, los registros de actividad del sistema, la seguridad del centro de datos y la custodia y copia de documentos. Al resolver el caso, la autoridad **declaró infundada la imputación sobre medidas de seguridad**.\n\n*Resolución Directoral N.º 3042-2021-JUS/DGTAIPD-DPDP. Segunda instancia: Resolución Directoral N.º 046-2024-JUS/DGTAIPD.*",
+  "summary": "Un establecimiento de salud publicó fotografías de clientes en su web. La ANPD revisó si habían autorizado ese uso y qué información recibían las personas al solicitar una cita o ser captadas por cámaras.",
+  "slug": "proteccion-de-datos-en-salud-fotografias-promocionales-citas-en-linea-y-videovigilancia",
+  "date": "2026-12-02",
+  "categoria": "proteccion-de-datos-personales",
+  "servicio": "proteccion-de-datos",
+  "title_seo": "Protección de datos en salud: fotografías promocionales, citas en línea y videovigilancia",
+  "title": "Protección de datos en salud: fotografías promocionales, citas en línea y videovigilancia"
+}
