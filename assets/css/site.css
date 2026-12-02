@@ -1199,3 +1199,25 @@ html.slides-open{overflow:hidden}
   .dp-steps{grid-template-rows:auto auto 1fr}
   .dp-steps li{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}
 }
+
+/* ----- Ajuste 1 dic: un tercio menos de espacio entre el hero y el primer bloque (todas las páginas salvo Inicio) ----- */
+.page-head + section{padding-top:67px}             /* Contacto y 404: 100 → 67 */
+.svc-hero + .dp-paths,.svc-hero + .svc-sit{padding-top:43px}  /* Empresas, Personas y servicios: 64 → 43 */
+.page-head + .svc-list{padding-top:37px}           /* Servicios: 56 → 37 */
+.page-head + .pres{padding-top:43px}               /* Presentaciones y Criterios: 64 → 43 */
+.page-head + .ed{padding-top:48px}                 /* Preguntas, Gestión legal y Novedades: 72 → 48 */
+@media (max-width:900px){
+  .page-head + section{padding-top:48px}           /* 72 → 48 */
+  .svc-hero + .dp-paths{padding-top:32px}          /* 48 → 32 */
+}
+
+/* ----- Ajuste 1 dic: foto de «Hola, soy Gabriel» (portada) un 15 % más pequeña ----- */
+@media (min-width:641px){
+  .dp-about .about-home{grid-template-columns:minmax(0,1fr) 170px}   /* 200 → 170 */
+}
+@media (min-width:641px) and (max-width:900px){
+  .dp-about .about-home{grid-template-columns:minmax(0,1fr) 128px}   /* 150 → 128 */
+}
+@media (max-width:640px){
+  .dp-about .portrait{width:120px}                                   /* 140 → 120 */
+}
