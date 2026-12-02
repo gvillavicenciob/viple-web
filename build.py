@@ -694,7 +694,7 @@ def render_pregunta(q):
     svc = q["servicio_asociado"]
     body_html = markdown.markdown(q["respuesta"], extensions=["extra", "sane_lists"])
     content = f"""
-<div class="page-head ed-head ed-article-head q-head">
+<div class="page-head ed-head ed-article-head q-head head-detalle">
   <div class="wrap ed-narrow">
     <a class="ed-back-top" href="/{base}/">← {PREGUNTAS["label"]}</a>
     <span class="ed-cat">{esc(SERVICE_NAMES[svc])}</span>
@@ -1079,7 +1079,7 @@ def render_presentacion(it):
     cat = (f'<a class="pres-cat-link" href="/servicios/{it["cat"]}/">{esc(PRES_CAT[it["cat"]])}</a>'
            if it["cat"] in SERVICE_NAMES else "")
     content = f'''
-<div class="page-head pres-head">
+<div class="page-head pres-head head-detalle">
   <div class="wrap">
     {cat}
     <h1>{esc(it.get("title"))}</h1>
@@ -1282,7 +1282,7 @@ def render_atento_item(it):
            f'<span aria-hidden="true">→</span></a></p>') if it["svc"] else ""
     extra = atento_fuente(it) + svc
     content = f'''
-<div class="page-head pres-head">
+<div class="page-head pres-head head-detalle">
   <div class="wrap">
     {crumbs}
     <a class="pres-cat-link" href="{atento_url(cat)}">{esc(ATENTO_NAMES[cat])}</a>

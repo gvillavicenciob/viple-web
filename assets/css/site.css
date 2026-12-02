@@ -1221,3 +1221,7 @@ html.slides-open{overflow:hidden}
 @media (max-width:640px){
   .dp-about .portrait{width:120px}                                   /* 140 → 120 */
 }
+
+/* ----- Ajuste 2 dic: título grande (H1) del hero de las páginas de una pregunta, una presentación o un criterio,
+   alineado a la izquierda (sin justificar, para evitar huecos dispares). La descripción sigue justificada. ----- */
+.page-head.head-detalle h1{text-align:left;text-align-last:auto}
