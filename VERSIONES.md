@@ -80,3 +80,7 @@ Inicio, Empresas, Personas, ¿Tienes preguntas?, Criterios de autoridades, Prese
 - «¿Tu equipo odia a Legal?» pasó a llamarse «¿Legal frena tu operación?» (/gestion-legal/); por ahora sin enlace en el menú ni en el pie.
 - En computadora los párrafos van justificados; en el celular, a la izquierda.
 - CSS nuevo al final de `site.css`, bloques «VERSIÓN DOS PUERTAS» y ajustes posteriores.
+
+## Publicación de borradores del CMS (7 dic 2026, tarea programada del 6 dic)
+
+Unidos a `main` en un solo despliegue: presentación «Protección de datos personales en el comercio electrónico» (PR 26) y Criterios de autoridades de inmobiliarias (PR 27), comercio electrónico (PR 29), salud (PR 30) y colegios (PR 31).
