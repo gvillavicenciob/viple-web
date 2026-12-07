@@ -1,0 +1,54 @@
+{
+  "draft": false,
+  "meta_description": "La ANPD revisó cómo un colegio informaba a las familias sobre el uso de imágenes, el envío de datos por un intercambio escolar y el acceso a datos sensibles.",
+  "slides": [
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/1-sem-4.jpg",
+      "alt": "La ANPD revisó las autorizaciones que un colegio solicitaba a las familias, el envío de datos al extranjero y los controles sobre la información de alumnos y padres."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/2-sem-4.jpg",
+      "alt": "La autoridad examinó cuatro cuestiones: la colaboración durante la fiscalización, el alcance de la autorización familiar, la transferencia internacional de datos y los controles de acceso y copia de información."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/3-sem-4.jpg",
+      "alt": "La atención de los fiscalizadores dependía de una sola persona. La autorización familiar agrupaba usos distintos y los equipos del personal permitían copiar información de un banco que contenía datos sensibles."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/4-sem-4.jpg",
+      "alt": "El colegio tuvo dificultades para mostrar la información requerida durante la visita. Además, al incluir «entre otros» junto a usos como cobranza, publicaciones y videos, dejaba sin precisar qué más autorizaban las familias."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/5-sem-4.jpg",
+      "alt": "La autoridad cuestionó cómo se informaba el envío de datos a Alemania. También observó que los permisos de acceso estaban insuficientemente documentados y que los equipos permitían copiar información sin restricciones adecuadas."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/6-sem-4.jpg",
+      "alt": "Admisión, secretaría, psicología, enfermería y comunicaciones pueden manejar información de una misma familia para fines distintos. Si las responsabilidades se concentran en una persona, su ausencia puede impedir que el colegio responda a una fiscalización."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/7-sem-4.jpg",
+      "alt": "Los datos de alumnos y padres pueden llegar a plataformas educativas, proveedores o programas internacionales. Identificar qué información recibe cada destinatario cobra especial importancia cuando se trata de salud, ingresos familiares o convicciones religiosas."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/8-sem-4.jpg",
+      "alt": "Conviene revisar qué información solicita el colegio durante la postulación, la matrícula y las actividades escolares, y distinguir esos usos de la autorización para publicar fotografías o videos de los alumnos."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/9-sem-4.jpg",
+      "alt": "El colegio puede definir quién verifica la autorización antes de publicar una imagen, quién puede consultar o copiar archivos y qué datos se envían al extranjero mediante plataformas o programas académicos."
+    },
+    {
+      "imagen": "/assets/uploads/criterios-de-autoridades/10-sem-4.jpg",
+      "alt": "¿Lo que el colegio comunica a las familias coincide con lo que hacen sus equipos cuando publican una fotografía, consultan un archivo o envían información para un intercambio?"
+    }
+  ],
+  "body": "**¿Qué autorizaban las familias?** Un colegio reunía en un mismo texto la prestación del servicio educativo, las actividades extracurriculares, las publicaciones, el uso de imágenes y videos, las comunicaciones y la cobranza. La lista incluía la expresión «entre otros». La Autoridad Nacional de Protección de Datos Personales (ANPD) observó que esa fórmula dejaba abiertas las finalidades e impedía a las familias conocer con precisión para qué se utilizaría su información.\n\n**¿Qué ocurría en el programa de intercambio?** El colegio enviaba datos a Alemania como parte de un intercambio escolar. La autoridad cuestionó que la información proporcionada a las familias no explicara adecuadamente esa transferencia.\n\n**¿Qué encontró la ANPD durante la visita?** El acceso a la información solicitada dependía de una sola persona. Esa dependencia dificultó que el colegio atendiera los requerimientos de los fiscalizadores. La autoridad también observó que la institución no había documentado adecuadamente los permisos de acceso y que los equipos del personal permitían copiar información sin restricciones suficientes. Entre los datos tratados figuraban información sobre la salud de los alumnos, los ingresos de los padres y las convicciones religiosas.\n\n*Resolución Directoral N.º 752-2017-JUS/DGTAIPD-DPDP.*",
+  "summary": "Un colegio pedía a las familias una sola autorización para actividades escolares, publicaciones, imágenes y otros usos. La ANPD revisó qué podían entender los padres y cómo se les informaba del envío de datos al extranjero.",
+  "slug": "proteccion-de-datos-en-colegios-imagenes-de-alumnos-intercambio-escolar-y-acceso-a-informacion-sensible",
+  "date": "2026-12-02",
+  "categoria": "proteccion-de-datos-personales",
+  "servicio": "proteccion-de-datos",
+  "title_seo": "Protección de datos en colegios: imágenes de alumnos, intercambio escolar y acceso a información sensible",
+  "title": "Protección de datos en colegios: imágenes de alumnos, intercambio escolar y acceso a información sensible"
+}
