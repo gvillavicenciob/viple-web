@@ -375,6 +375,7 @@ def render(url, content, title, description, nav="", logo="cuadrado",
         "{{brand}}": brand(logo),
         "{{svc_menu}}": svc_menu(),
         "{{atento_menu}}": atento_menu(),
+        "{{preguntas_menu}}": preguntas_menu(),
         "{{foot_novedades}}": FOOT_NOVEDADES[0],
         "{{content}}": content,
     }.items():
@@ -732,7 +733,7 @@ def build_preguntas(publicadas):
             if not qs:
                 continue
             lis = "".join(f'<li><a href="{q_url(q)}">{esc(q["pregunta"])}</a></li>' for q in qs)
-            grupos += f"""<details class="acc">
+            grupos += f"""<details class="acc" id="{s["slug"]}">
       <summary><span class="acc-ico">{icon(SVC_ICONS.get(s["slug"], "doc-check"))}</span><span class="acc-name">{esc(s["name"])}</span><span class="acc-n">{len(qs)}</span></summary>
       <ul class="acc-list">{lis}</ul>
     </details>"""
@@ -1165,6 +1166,15 @@ ATENTO_NAMES = {c["id"]: c["name"] for c in ATENTO_CATS}
 # Direcciones reservadas: una publicación no puede usar el slug de una subsección
 ATENTO_RESERVADOS = set(ATENTO_NAMES)
 CUR = ' aria-current="page"'
+
+
+def preguntas_menu():
+    """Opciones del desplegable «¿Tienes preguntas?» del menú principal (después de «Ver todas»): solo las
+    categorías (servicios) con preguntas publicadas. Cada una abre su grupo en /preguntas/ (#<servicio>)."""
+    base = PREGUNTAS["base"]
+    con = {q["servicio_asociado"] for q in PUBLICADAS}
+    return "\n".join(f'              <li><a href="/{base}/#{s["slug"]}">{esc(s["name"])}</a></li>'
+                     for s in SERVICIOS if s["slug"] in con)
 
 
 def atento_url(cat=None):

@@ -70,6 +70,18 @@
     document.addEventListener('click', function (e) { if (!li.contains(e.target) && li.classList.contains('open')) set(false); });
   });
 
+  // «¿Tienes preguntas?»: un enlace /preguntas/#<categoría> (desplegable del menú) abre ese grupo y lo muestra
+  var abrirGrupo = function () {
+    var id = decodeURIComponent((location.hash || '').slice(1));
+    var g = id && document.getElementById(id);
+    if (!g || !g.matches('details.acc')) return;
+    g.open = true;
+    g.scrollIntoView({ block: 'start' });
+    var s = g.querySelector('summary'); if (s) s.focus({ preventScroll: true });
+  };
+  abrirGrupo();
+  window.addEventListener('hashchange', abrirGrupo);
+
   // Visor de diapositivas (Presentaciones especiales)
   document.querySelectorAll('[data-slides]').forEach(function (box) {
     var track = box.querySelector('.slides-track');

@@ -1225,3 +1225,10 @@ html.slides-open{overflow:hidden}
 /* ----- Ajuste 2 dic: título grande (H1) del hero de las páginas de una pregunta, una presentación o un criterio,
    alineado a la izquierda (sin justificar, para evitar huecos dispares). La descripción sigue justificada. ----- */
 .page-head.head-detalle h1{text-align:left;text-align-last:auto}
+
+/* ----- Ajuste 7 dic: título grande (H1) del hero de una pregunta, una presentación o un criterio, un tercio más pequeño ----- */
+.ed-article-head.head-detalle h1{font-size:calc(clamp(2rem,4vw,3.1rem) * 2 / 3)}      /* preguntas: 32–49.6 px → 21.3–33 px */
+.pres-head.head-detalle h1{font-size:calc(clamp(2.1rem,4.4vw,3.5rem) * 2 / 3)}        /* presentaciones y criterios: 33.6–56 px → 22.4–37.3 px */
+
+/* ----- Ajuste 7 dic: desplegable «¿Tienes preguntas?» → el grupo elegido queda visible bajo el encabezado fijo ----- */
+details.acc{scroll-margin-top:calc(var(--header-h) + 16px)}
